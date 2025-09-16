@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "field_flavors",
+	"version": "${version}",
+	"name": "Field of Flavors",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"ParterT"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/ParterT/Field-of-Flavors-fabric"
+	},
+	"license": "MIT",
+	"icon": "assets/field_flavors/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.partert.field_flavors.FieldOfFlavors"
+		],
+		"fabric-datagen": [
+			"net.partert.field_flavors.FieldOfFlavorsDataGenerator"
+		],
+        "client": [
+            "net.partert.field_flavors.FieldOfFlavorsClient"
+        ]
+	},
+	"mixins": [
+		"field_flavors.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
